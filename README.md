@@ -10,6 +10,7 @@ My personal configuration for a better macos experience (similar to linux)
 - OrbStack: much better docker desktop alternative
 - Raycast: must have for quick access to things. Exploring plugins is a must
 - Ghostty: blazing-fast terminal emulator
+- Caffeine: simple app to block sleep mode
 
 ## Terminal
 
