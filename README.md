@@ -9,12 +9,13 @@ In order of priority:
 - Raycast: must have for quick access to things. Exploring extensions is a must
   - Coffee: extension to block sleep mode, replaces the Caffeine app
 - Ghostty: blazing-fast terminal emulator
+- Brave: my browser
+- VSCodium: my code editor, VS Code without Microsoft's telemetry
 - AltTab: Actual good alt+tab. There's a downside, that it says it's capturing your screen all the time...
 - Shottr: Best screenshot tool for macos
-- Karabiner-Elements: key remapping. I use it to swap Command and Option on an external keyboard
 
 ```bash
-brew install --cask orbstack raycast ghostty alt-tab shottr karabiner-elements
+brew install --cask orbstack raycast ghostty brave-browser vscodium alt-tab shottr
 ```
 
 ### Optional
@@ -25,6 +26,10 @@ brew install --cask orbstack raycast ghostty alt-tab shottr karabiner-elements
 ```bash
 brew install --cask stats linearmouse
 ```
+
+## Keyboard
+
+I customize my keyboard with the [VIA web app](https://usevia.app), so there's nothing to install. If your keyboard doesn't support VIA and you want to remap keys, I'd recommend Karabiner-Elements. If you don't need that, you're better off without it.
 
 ## Terminal
 
