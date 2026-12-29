@@ -13,18 +13,18 @@ In order of priority:
 - VSCodium: my code editor, VS Code without Microsoft's telemetry
 - AltTab: Actual good alt+tab. There's a downside, that it says it's capturing your screen all the time...
 - Shottr: Best screenshot tool for macos
+- LinearMouse: per-mouse settings, mainly to disable pointer acceleration
 
 ```bash
-brew install --cask orbstack raycast ghostty brave-browser vscodium alt-tab shottr
+brew install --cask orbstack raycast ghostty brave-browser vscodium alt-tab shottr linearmouse
 ```
 
 ### Optional
 
 - Stats: Cool menu bar stats, rather than having to open "Activity Monitor". Useful, but I don't use it that often
-- LinearMouse: per-mouse settings, mainly to disable pointer acceleration
 
 ```bash
-brew install --cask stats linearmouse
+brew install --cask stats
 ```
 
 ## Keyboard
